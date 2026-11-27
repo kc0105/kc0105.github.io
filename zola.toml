@@ -1,0 +1,63 @@
+#:tombi schema.strict = false
+
+base_url = "https://kc0105.github.io/"
+title = "two drifter"
+description = "two drifter's webpage"
+default_language = "en"
+theme = "serenity"
+output_dir = "public"
+compile_sass = true
+minify_html = false
+build_search_index = true
+generate_feeds = false
+taxonomies = [{ name = "tags" }, { name = "categories" }]
+
+[search]
+index_format = "fuse_json"
+include_title = true
+include_description = true
+include_content = true
+
+[markdown]
+render_emoji = true
+external_links_target_blank = false
+external_links_no_follow = true
+external_links_no_referrer = true
+smart_punctuation = false
+github_alerts = true
+
+[markdown.highlighting]
+style = "class"
+light_theme = "one-light"
+dark_theme = "one-dark-pro"
+
+[slugify]
+paths = "on"
+taxonomies = "on"
+anchors = "on"
+
+# =========================================================================================
+
+[extra]
+nav = [
+  { name = "blog", path = "/blog" },
+  # { name = "tags", path = "/tags" },
+]
+
+name = "Two Drifters"
+handle = "two-drifters"
+bio = "Beautiful for not lingering"
+links = [
+  { name = "GitHub", icon = "github", url = "https://github.com/kc0105" },
+]
+
+blog_section_path = "/blog"
+
+color_scheme = "light"
+back_link_text = "Back"
+
+footer_copyright = ""
+footer_credits = false
+
+not_found_error_text = "404 Not Found"
+not_found_recover_text = "« back to home »"
